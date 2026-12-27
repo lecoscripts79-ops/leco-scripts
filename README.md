@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner-animated.gif" alt="LECO Studios: Scripts, Maps and Props" width="100%">
+  <img src="docs/images/banner-animated.gif" alt="LECO: Scripts, Maps and Props" width="100%">
 </p>
 
 <p align="center">
@@ -41,16 +41,16 @@ Questions, found a bug or need help with the installation? Join us on **[Discord
 
 ## 📄 Copyright
 
-**© 2026 LECO Studios. All rights reserved.**
+**© 2026 LECO. All rights reserved.**
 
 What you may do with a download is explained in the instructions of each project.
 
 ---
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="LECO Studios logo" width="90">
+  <img src="docs/images/logo.png" alt="LECO logo" width="90">
 </p>
 
 <p align="center">
-  <sub>LECO Studios is an independent project and is not affiliated with Rockstar Games or Cfx.re.</sub>
+  <sub>LECO is an independent project and is not affiliated with Rockstar Games or Cfx.re.</sub>
 </p>
