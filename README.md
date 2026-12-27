@@ -1,67 +1,56 @@
 <p align="center">
-  <img src="docs/images/banner-animated.gif" alt="LECO Studios: Scripts, Maps und Props" width="100%">
+  <img src="docs/images/banner-animated.gif" alt="LECO Studios: Scripts, Maps and Props" width="100%">
 </p>
 
 <p align="center">
-  <b>Scripts, Maps und Props für deinen RedM-Server</b>
+  <b>Scripts, maps and props for your RedM server</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/F%C3%BCr-RedM-299740?style=for-the-badge&labelColor=000000" alt="Für RedM">
-  <img src="https://img.shields.io/badge/Scripts-VORP-41B93C?style=for-the-badge&labelColor=000000" alt="Scripts für VORP">
-  <a href="https://discord.gg/ANa9r54m9u"><img src="https://img.shields.io/badge/Hilfe-Discord-FFBA52?style=for-the-badge&labelColor=000000" alt="Hilfe auf Discord"></a>
+  <img src="https://img.shields.io/badge/Made%20for-RedM-299740?style=for-the-badge&labelColor=000000" alt="Made for RedM">
+  <a href="https://discord.gg/ANa9r54m9u"><img src="https://img.shields.io/badge/Support-Discord-FFBA52?style=for-the-badge&labelColor=000000" alt="Support on Discord"></a>
 </p>
 
 <p align="center">
   <a href="#-props">Props</a> ·
-  <a href="#-scripts">Scripts</a> ·
   <a href="#-maps">Maps</a> ·
-  <a href="#-hilfe">Hilfe</a>
+  <a href="#-support">Support</a>
 </p>
 
 ---
 
 ## 🗿 Props
 
-### Western Tribute · kostenlos
+### Western Tribute · free
 
 <a href="https://github.com/lecoscripts79-ops/leco_westernTribute">
-  <img src="docs/images/western-tribute.jpg" alt="Western Tribute: Denkmal mit Filmkamera, Regiestuhl und Filmrolle" width="100%">
+  <img src="docs/images/western-tribute.jpg" alt="Western Tribute: memorial with a film camera, a director's chair and a film reel" width="100%">
 </a>
 
-Ein Denkmal für Clint Eastwood: alte Filmkamera, Regiestuhl und Filmrolle auf einem Steinsockel. Du kannst es frei auf deiner Map aufstellen.
+A tribute to Clint Eastwood: a vintage film camera, a director's chair and a film reel on a stone pedestal. Place it anywhere on your map.
 
-**[⬇ Herunterladen](https://github.com/lecoscripts79-ops/leco_westernTribute/releases/latest)** · [Anleitung ansehen](https://github.com/lecoscripts79-ops/leco_westernTribute#readme)
-
-## 🦎 Scripts
-
-Unsere Scripts entwickeln wir für VORP.
-
-| Script | Beschreibung | Status |
-| --- | --- | --- |
-| **Crafting** | Herstellen aus einem echten Rezeptbuch, mit eigenen Rezepten für jeden Beruf | 🟠 In Entwicklung |
-| **Butcher** | Tiere in der Wildnis häuten und am Metzgertisch zerlegen, ganz ohne Menü | 🟠 In Entwicklung |
+**[⬇ Download](https://github.com/lecoscripts79-ops/leco_westernTribute/releases/latest)** · [Read the instructions](https://github.com/lecoscripts79-ops/leco_westernTribute#readme)
 
 ## 🌍 Maps
 
-Unsere erste Map kommt noch.
+Our first map is on its way.
 
-## 💬 Hilfe
+## 💬 Support
 
-Du hast Fragen, einen Fehler gefunden oder brauchst Hilfe beim Einbau? Schreib uns auf **[Discord](https://discord.gg/ANa9r54m9u)**.
+Questions, found a bug or need help with the installation? Join us on **[Discord](https://discord.gg/ANa9r54m9u)**.
 
-## 📄 Rechte
+## 📄 Copyright
 
-**© 2026 LECO Studios. Alle Rechte vorbehalten.**
+**© 2026 LECO Studios. All rights reserved.**
 
-Was du mit einem Download machen darfst, steht in der Anleitung des jeweiligen Projekts.
+What you may do with a download is explained in the instructions of each project.
 
 ---
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="LECO Studios Logo" width="90">
+  <img src="docs/images/logo.png" alt="LECO Studios logo" width="90">
 </p>
 
 <p align="center">
-  <sub>LECO Studios ist ein unabhängiges Projekt und gehört nicht zu Rockstar Games oder Cfx.re.</sub>
+  <sub>LECO Studios is an independent project and is not affiliated with Rockstar Games or Cfx.re.</sub>
 </p>
