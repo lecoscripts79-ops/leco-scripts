@@ -1,73 +1,67 @@
 <p align="center">
-  <img src="docs/images/banner-animated.gif" alt="LECO: Scripts und Maps" width="100%">
+  <img src="docs/images/banner-animated.gif" alt="LECO Studios: Scripts, Maps und Props" width="100%">
 </p>
 
 <p align="center">
-  <b>[EIN SATZ: Was machen die Scripts und Maps, und für wen sind sie?]</b>
+  <b>Scripts, Maps und Props für deinen RedM-Server</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-[VERSION]-299740?style=for-the-badge&labelColor=000000" alt="Version">
-  <img src="https://img.shields.io/badge/Sprache-[SPRACHE]-41B93C?style=for-the-badge&labelColor=000000" alt="Sprache">
-  <img src="https://img.shields.io/badge/Lizenz-[LIZENZ]-FFBA52?style=for-the-badge&labelColor=000000" alt="Lizenz">
+  <img src="https://img.shields.io/badge/F%C3%BCr-RedM-299740?style=for-the-badge&labelColor=000000" alt="Für RedM">
+  <img src="https://img.shields.io/badge/Scripts-VORP-41B93C?style=for-the-badge&labelColor=000000" alt="Scripts für VORP">
+  <a href="https://discord.gg/ANa9r54m9u"><img src="https://img.shields.io/badge/Hilfe-Discord-FFBA52?style=for-the-badge&labelColor=000000" alt="Hilfe auf Discord"></a>
 </p>
 
 <p align="center">
+  <a href="#-props">Props</a> ·
   <a href="#-scripts">Scripts</a> ·
   <a href="#-maps">Maps</a> ·
-  <a href="#-installation">Installation</a> ·
-  <a href="#-konfiguration">Konfiguration</a> ·
   <a href="#-hilfe">Hilfe</a>
 </p>
 
 ---
 
+## 🗿 Props
+
+### Western Tribute · kostenlos
+
+<a href="https://github.com/lecoscripts79-ops/leco_westernTribute">
+  <img src="docs/images/western-tribute.jpg" alt="Western Tribute: Denkmal mit Filmkamera, Regiestuhl und Filmrolle" width="100%">
+</a>
+
+Ein Denkmal für Clint Eastwood: alte Filmkamera, Regiestuhl und Filmrolle auf einem Steinsockel. Du kannst es frei auf deiner Map aufstellen.
+
+**[⬇ Herunterladen](https://github.com/lecoscripts79-ops/leco_westernTribute/releases/latest)** · [Anleitung ansehen](https://github.com/lecoscripts79-ops/leco_westernTribute#readme)
+
 ## 🦎 Scripts
+
+Unsere Scripts entwickeln wir für VORP.
 
 | Script | Beschreibung | Status |
 | --- | --- | --- |
-| [`[SCRIPT-1]`](scripts/[SCRIPT-1]) | [Kurzbeschreibung] | 🟢 Fertig |
-| [`[SCRIPT-2]`](scripts/[SCRIPT-2]) | [Kurzbeschreibung] | 🟠 In Arbeit |
+| **Crafting** | Herstellen aus einem echten Rezeptbuch, mit eigenen Rezepten für jeden Beruf | 🟠 In Entwicklung |
+| **Butcher** | Tiere in der Wildnis häuten und am Metzgertisch zerlegen, ganz ohne Menü | 🟠 In Entwicklung |
 
 ## 🌍 Maps
 
-| Map | Beschreibung | Status |
-| --- | --- | --- |
-| [`[MAP-1]`](maps/[MAP-1]) | [Kurzbeschreibung] | 🟢 Fertig |
-
-## 🎬 Vorschau
-
-[Screenshot oder GIF nach docs/images/ legen und hier einbinden]
-
-## 🚀 Installation
-
-**Voraussetzungen:** [z. B. benötigte Programme und Versionen]
-
-1. Repository herunterladen:
-
-   ```bash
-   git clone https://github.com/[GITHUB-NAME]/[REPO-NAME].git
-   ```
-
-2. [Zweiter Schritt]
-3. [Script starten]
-
-## 🔧 Konfiguration
-
-| Einstellung | Standard | Bedeutung |
-| --- | --- | --- |
-| `[NAME]` | `[WERT]` | [Was sie bewirkt] |
+Unsere erste Map kommt noch.
 
 ## 💬 Hilfe
 
-Fehler gefunden oder eine Idee? Öffne ein [Issue](https://github.com/[GITHUB-NAME]/[REPO-NAME]/issues).
+Du hast Fragen, einen Fehler gefunden oder brauchst Hilfe beim Einbau? Schreib uns auf **[Discord](https://discord.gg/ANa9r54m9u)**.
 
-## 📄 Lizenz
+## 📄 Rechte
 
-[LIZENZ], siehe [LICENSE](LICENSE).
+**© 2026 LECO Studios. Alle Rechte vorbehalten.**
+
+Was du mit einem Download machen darfst, steht in der Anleitung des jeweiligen Projekts.
 
 ---
 
 <p align="center">
-  <img src="docs/images/logo.png" alt="LECO Logo" width="90">
+  <img src="docs/images/logo.png" alt="LECO Studios Logo" width="90">
+</p>
+
+<p align="center">
+  <sub>LECO Studios ist ein unabhängiges Projekt und gehört nicht zu Rockstar Games oder Cfx.re.</sub>
 </p>
